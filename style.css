@@ -12,8 +12,9 @@
 
 body {
   margin: 0;
-  background: #edf0f2;
-  color: #20242a;
+  background-color: #000000;
+  background-image: url("./assets/Spacebackground.png");
+  color: hsl(0, 0%, 100%), 14%, 15%);
   font-family: system-ui, sans-serif;
   line-height: 1.6;
 }
@@ -22,7 +23,7 @@ body {
   max-width: 60rem;
   margin: auto;
   padding: 1rem;
-  background: #fff;
+
 }
 
 h1,
