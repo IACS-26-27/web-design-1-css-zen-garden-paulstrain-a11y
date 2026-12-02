@@ -6,6 +6,8 @@
  * Acknowledgments/Sources: [images, fonts, borrowed code, AI tool/date/help]
  **********************************/
 /* Starter CSS: replace these choices with your own design. */
+@import url('https://fonts.googleapis.com/css2?family=Patua+One&display=swap');
+
 * {
   box-sizing: border-box;
 }
@@ -14,8 +16,8 @@ body {
   margin: 0;
   background-color: #000000;
   background-image: url("./assets/Spacebackground.png");
-  color: hsl(0, 0%, 100%), 14%, 15%);
-  font-family: system-ui, sans-serif;
+  color: hsl(0, 14%, 15%);
+  font-family: "Patua One";
   line-height: 1.6;
 }
 
