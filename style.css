@@ -23,7 +23,7 @@ body {
   color: white;
   font-family: "Patua One";
   line-height: 1.6;
-  background-image: url("./assets/Spaceship.png");
+  header: url("./assets/Spaceship.png");
 
 }
 
