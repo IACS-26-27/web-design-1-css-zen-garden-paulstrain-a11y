@@ -16,9 +16,10 @@ body {
   margin: 0;
   background-color: #000000;
   background-image: url("./assets/Spacebackground.png");
-  color: hsl(0, 14%, 15%);
+  color: white;
   font-family: "Patua One";
   line-height: 1.6;
+
 }
 
 .page-wrapper {
