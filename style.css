@@ -23,7 +23,6 @@ body {
   color: white;
   font-family: "Patua One";
   line-height: 1.6;
-  header: url("./assets/Spaceship.png");
 
 }
 
@@ -38,7 +37,35 @@ h1 {
   font-size: 89px;
 }
 
-h2,
+h1 {
+
+  position: relative;
+
+  isolation: isolate;
+
+}
+
+
+
+h1::before {
+
+  content: "";
+
+  position: absolute;
+
+  inset: -40px -20px;
+
+  background: url("assets/Spaceship.png") no-repeat center / contain;
+
+  z-index: -1;
+
+}
+
+h2 {
+  /*styling coming soon*/
+}
+
+
 h3,
 h4 {
   line-height: 1.2;
